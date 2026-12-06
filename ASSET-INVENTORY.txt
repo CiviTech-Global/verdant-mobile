@@ -1,0 +1,17 @@
+Project asset inventory
+
+app.js
+README.md
+styles.css
+index.html
+assets/brand-mark.svg
+assets/illustrations/botanical.svg
+assets/illustrations/hero-phone.svg
+assets/products/40683_0.jpg
+assets/products/41427-main_100_0.jpg
+assets/products/41416-main_100_0.jpg
+assets/products/40672_0.jpg
+assets/products/40658_0.jpg
+assets/products/41422-main_200_0.jpg
+assets/products/40555_0.jpg
+assets/products/41418-main_100_0.jpg

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3eb">
+  <meta name="description" content="Verdant — کشف هوشمندانه دنیای موبایل و فناوری">
+  <title>Verdant — دنیای موبایل، با نگاهی تازه</title>
+  <link rel="icon" href="assets/brand-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> دنیای فناوری، ساده‌تر و الهام‌بخش‌تر <span class="announcement-en">A calmer way to discover technology</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Verdant home"><img src="assets/brand-mark.svg" alt=""><span>verdant<span class="brand-dot">.</span></span></a>
+    <nav class="desktop-nav" aria-label="ناوبری اصلی">
+      <a class="active" href="#discover">کشف دستگاه‌ها</a><a href="#categories">دسته‌بندی‌ها</a><a href="#stories">مجله فناوری</a><a href="#compare">مقایسه</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="جستجو">⌕</button>
+      <button class="language-button" id="languageToggle">EN</button>
+      <button class="menu-button" id="menuToggle" aria-label="باز کردن منو">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-fa="کاوشی تازه در دنیای فناوری" data-en="A fresh perspective on technology">کاوشی تازه در دنیای فناوری</span></div>
+        <h1 data-fa="انتخاب هوشمندانه،<br><em>زندگی ساده‌تر.</em>" data-en="Choose with clarity,<br><em>live a little better.</em>">انتخاب هوشمندانه،<br><em>زندگی ساده‌تر.</em></h1>
+        <p data-fa="دنیای موبایل را با آرامش کشف کنید؛ مشخصات، مقایسه‌ها و داستان‌هایی که به انتخاب بهتر کمک می‌کنند." data-en="Explore the world of mobile with clarity — thoughtful specs, comparisons and stories that help you choose better.">دنیای موبایل را با آرامش کشف کنید؛ مشخصات، مقایسه‌ها و داستان‌هایی که به انتخاب بهتر کمک می‌کنند.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#discover"><span data-fa="مشاهده دستگاه‌ها" data-en="Explore devices">مشاهده دستگاه‌ها</span><span class="arrow">↙</span></a><a class="text-link" href="#compare" data-fa="مقایسه دستگاه‌ها" data-en="Compare devices">مقایسه دستگاه‌ها <span>←</span></a></div>
+        <div class="hero-note"><span class="tiny-leaf">✳</span><span data-fa="فناوری، با لمس طبیعت" data-en="Technology, with a natural touch">فناوری، با لمس طبیعت</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-blob"></div><img class="hero-phone" src="assets/illustrations/hero-phone.svg" alt="تصویر گرافیکی یک گوشی هوشمند">
+        <div class="float-card float-spec"><span class="float-icon">✳</span><div><b>120 Hz</b><small data-fa="نمایشگر روان" data-en="Smooth display">نمایشگر روان</small></div></div>
+        <div class="float-card float-leaf"><span>✦</span><div><b>01 / 04</b><small data-fa="انتخاب سردبیری" data-en="Editor's pick">انتخاب سردبیری</small></div></div>
+        <img class="botanical" src="assets/illustrations/botanical.svg" alt="">
+        <span class="art-caption">DESIGNED TO FEEL NATURAL</span>
+      </div>
+    </section>
+
+    <section class="search-panel shell" id="searchPanel">
+      <div class="search-intro"><span class="search-mark">⌕</span><div><b data-fa="دنبال چه دستگاهی هستید؟" data-en="What are you looking for?">دنبال چه دستگاهی هستید؟</b><small data-fa="نام برند یا مدل را جستجو کنید" data-en="Search by brand or model">نام برند یا مدل را جستجو کنید</small></div></div>
+      <div class="search-field"><input id="deviceSearch" type="search" placeholder="مثلاً Huawei Mate 90 Air" aria-label="جستجوی دستگاه"><button id="searchButton" aria-label="جستجو">←</button></div>
+      <div class="search-hint"><span data-fa="جستجوهای محبوب:" data-en="Popular:">جستجوهای محبوب:</span><button class="chip-search" data-query="Huawei">Huawei</button><button class="chip-search" data-query="Samsung">Samsung</button><button class="chip-search" data-query="Apple">Apple</button></div>
+    </section>
+
+    <section class="section shell" id="discover">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-fa="انتخاب‌های منتخب" data-en="Curated selection">انتخاب‌های منتخب</span></div><h2 data-fa="دستگاه‌هایی برای <em>زندگی امروز.</em>" data-en="Devices for <em>everyday life.</em>">دستگاه‌هایی برای <em>زندگی امروز.</em></h2></div><a class="view-all" href="#categories" data-fa="همه دستگاه‌ها" data-en="All devices">همه دستگاه‌ها <span>↙</span></a></div>
+      <div class="filter-row"><div class="filters" id="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="flagship">پرچمدار</button><button class="filter" data-filter="mid">میان‌رده</button><button class="filter" data-filter="new">تازه‌وارد</button></div><span class="result-count" id="resultCount">۴ دستگاه منتخب</span></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card featured-product" data-brand="Huawei" data-category="flagship new" data-name="Huawei Mate 90 Air">
+          <div class="product-visual visual-sage"><span class="product-tag">NEW ARRIVAL</span><img src="assets/products/41422-main_200_0.jpg" alt="Huawei Mate 90 Air" onerror="this.src='assets/illustrations/hero-phone.svg'"><button class="quick-view" data-product="mate">مشاهده جزئیات <span>↙</span></button></div>
+          <div class="product-info"><div><small>HUAWEI</small><h3>Mate 90 Air</h3></div><span class="product-number">۰۱</span></div><div class="product-meta"><span>نمایشگر · دوربین · طراحی</span><button class="compare-add" data-compare="mate">+ مقایسه</button></div>
+        </article>
+        <article class="product-card" data-brand="Honor" data-category="mid new" data-name="Honor 700">
+          <div class="product-visual visual-clay"><span class="product-tag">EDITOR'S PICK</span><img src="assets/products/41418-main_100_0.jpg" alt="Honor 700" onerror="this.src='assets/illustrations/hero-phone.svg'"><button class="quick-view" data-product="honor">مشاهده جزئیات <span>↙</span></button></div>
+          <div class="product-info"><div><small>HONOR</small><h3>Honor 700</h3></div><span class="product-number">۰۲</span></div><div class="product-meta"><span>متعادل و خوش‌ساخت</span><button class="compare-add" data-compare="honor">+ مقایسه</button></div>
+        </article>
+        <article class="product-card" data-brand="Huawei" data-category="mid" data-name="Huawei Osta O1 Pro">
+          <div class="product-visual visual-lime"><span class="product-tag">SMART CHOICE</span><img src="assets/products/41416-main_100_0.jpg" alt="Huawei Osta O1 Pro" onerror="this.src='assets/illustrations/hero-phone.svg'"><button class="quick-view" data-product="osta">مشاهده جزئیات <span>↙</span></button></div>
+          <div class="product-info"><div><small>HUAWEI</small><h3>Osta O1 Pro</h3></div><span class="product-number">۰۳</span></div><div class="product-meta"><span>سبک و کاربردی</span><button class="compare-add" data-compare="osta">+ مقایسه</button></div>
+        </article>
+        <article class="product-card" data-brand="Honor" data-category="new" data-name="Honor Choice T20">
+          <div class="product-visual visual-peach"><span class="product-tag">JUST IN</span><img src="assets/products/41427-main_100_0.jpg" alt="Honor Choice T20" onerror="this.src='assets/illustrations/hero-phone.svg'"><button class="quick-view" data-product="choice">مشاهده جزئیات <span>↙</span></button></div>
+          <div class="product-info"><div><small>HONOR</small><h3>Choice T20</h3></div><span class="product-number">۰۴</span></div><div class="product-meta"><span>اکوسیستم هوشمند</span><button class="compare-add" data-compare="choice">+ مقایسه</button></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>موردی با این جستجو پیدا نشد. عبارت دیگری را امتحان کنید.</p>
+    </section>
+
+    <section class="category-band" id="categories"><div class="shell category-inner"><div class="category-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-fa="مسیر خودتان را پیدا کنید" data-en="Find your way">مسیر خودتان را پیدا کنید</span></div><h2 data-fa="فناوری برای هر<br><em>سبک زندگی.</em>" data-en="Technology for<br><em>every rhythm.</em>">فناوری برای هر<br><em>سبک زندگی.</em></h2><p data-fa="از گوشی هوشمند تا ابزارهای پوشیدنی؛ هر آنچه به زندگی شما معنا و کارایی می‌دهد." data-en="From smartphones to wearables — thoughtful tools for the way you live.">از گوشی هوشمند تا ابزارهای پوشیدنی؛ هر آنچه به زندگی شما معنا و کارایی می‌دهد.</p></div>
+      <div class="category-list">
+        <a class="category-item" href="#discover"><span class="category-icon">▯</span><span><b data-fa="گوشی‌های موبایل" data-en="Smartphones">گوشی‌های موبایل</b><small>SMARTPHONES</small></span><span class="category-arrow">↙</span></a>
+        <a class="category-item" href="#discover"><span class="category-icon">▭</span><span><b data-fa="تبلت‌ها" data-en="Tablets">تبلت‌ها</b><small>TABLETS</small></span><span class="category-arrow">↙</span></a>
+        <a class="category-item" href="#discover"><span class="category-icon">◷</span><span><b data-fa="ساعت‌های هوشمند" data-en="Wearables">ساعت‌های هوشمند</b><small>WEARABLES</small></span><span class="category-arrow">↙</span></a>
+        <a class="category-item" href="#discover"><span class="category-icon">⌁</span><span><b data-fa="لوازم جانبی" data-en="Accessories">لوازم جانبی</b><small>ACCESSORIES</small></span><span class="category-arrow">↙</span></a>
+      </div>
+    </div></section>
+
+    <section class="compare-section shell" id="compare"><div class="compare-art"><div class="compare-circle"></div><div class="mini-phone mini-phone-one"></div><div class="mini-phone mini-phone-two"></div><span class="compare-spark">✳</span></div><div class="compare-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-fa="انتخاب با آگاهی" data-en="Choose with confidence">انتخاب با آگاهی</span></div><h2 data-fa="دو انتخاب.<br><em>یک تصمیم بهتر.</em>" data-en="Two choices.<br><em>One clearer decision.</em>">دو انتخاب.<br><em>یک تصمیم بهتر.</em></h2><p data-fa="مشخصات مهم را کنار هم ببینید و تفاوت‌ها را بدون پیچیدگی پیدا کنید." data-en="Put the details side by side and see what really matters — without the noise.">مشخصات مهم را کنار هم ببینید و تفاوت‌ها را بدون پیچیدگی پیدا کنید.</p><div class="compare-selected" id="compareSelected"><span>هنوز دستگاهی انتخاب نشده</span></div><button class="button button-dark" id="compareButton"><span data-fa="شروع مقایسه" data-en="Start comparing">شروع مقایسه</span><span class="arrow">↙</span></button></div></section>
+
+    <section class="stories shell" id="stories"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-fa="از دنیای فناوری" data-en="From the world of tech">از دنیای فناوری</span></div><h2 data-fa="دانستن، بخشی از <em>انتخاب است.</em>" data-en="Knowledge is part of <em>the choice.</em>">دانستن، بخشی از <em>انتخاب است.</em></h2></div><a class="view-all" href="#stories" data-fa="مجله را ببینید" data-en="Explore journal">مجله را ببینید <span>↙</span></a></div>
+      <div class="story-grid"><article class="story-card story-large"><div class="story-visual story-visual-one"><span class="story-orb"></span><span class="story-leaf">✳</span><span class="story-index">01 / INSIGHT</span></div><div class="story-text"><small>راهنمای خرید · ۶ دقیقه مطالعه</small><h3>چطور گوشی مناسب سبک زندگی خود را انتخاب کنیم؟</h3><a href="#discover">خواندن داستان <span>↙</span></a></div></article><article class="story-card"><div class="story-visual story-visual-two"><span class="story-device"></span><span class="story-index">02 / DESIGN</span></div><div class="story-text"><small>طراحی · ۴ دقیقه مطالعه</small><h3>وقتی طراحی خوب، تجربه را ساده می‌کند</h3><a href="#discover">خواندن داستان <span>↙</span></a></div></article><article class="story-card"><div class="story-visual story-visual-three"><span class="story-sun"></span><span class="story-index">03 / EXPLAINED</span></div><div class="story-text"><small>فناوری · ۵ دقیقه مطالعه</small><h3>نمایشگرهای روان؛ فراتر از یک عدد</h3><a href="#discover">خواندن داستان <span>↙</span></a></div></article></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-main"><div><a class="brand footer-brand" href="#"><img src="assets/brand-mark.svg" alt=""><span>verdant<span class="brand-dot">.</span></span></a><p data-fa="فناوری را بهتر بشناسید،<br>هوشمندانه‌تر انتخاب کنید." data-en="Understand technology.<br>Choose with intention.">فناوری را بهتر بشناسید،<br>هوشمندانه‌تر انتخاب کنید.</p></div><div class="footer-links"><div><b>EXPLORE</b><a href="#discover">دستگاه‌ها</a><a href="#categories">دسته‌بندی‌ها</a><a href="#compare">مقایسه</a></div><div><b>DISCOVER</b><a href="#stories">مجله فناوری</a><a href="#stories">راهنمای خرید</a><a href="#stories">بررسی‌ها</a></div><div><b>VERDANT</b><a href="#">درباره ما</a><a href="#">تماس</a><a href="#">حریم خصوصی</a></div></div></div><div class="shell footer-bottom"><span>© 2026 VERDANT. MADE WITH CLARITY.</span><span>DESIGNED TO FEEL NATURAL <b>✳</b></span></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden><section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><div class="modal-visual"><img id="modalImage" src="" alt=""></div><div class="modal-content"><div class="eyebrow">DEVICE OVERVIEW</div><h2 id="modalTitle">Device name</h2><p id="modalDescription"></p><div class="spec-list" id="modalSpecs"></div><button class="button button-dark" id="modalCompare">افزودن به مقایسه <span class="arrow">↙</span></button></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
